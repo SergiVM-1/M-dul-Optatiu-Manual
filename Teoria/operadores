@@ -1,0 +1,50 @@
+#Operadores aritméticos: simbolo o palabra que asigna valor especial
+print(2 + 3)
+print(2 - 3)
+print(2 * 3)
+print(2 / 3)
+print(2 % 3)
+print(2 ** 3) #Potencia el de la izq con el de la derecha
+print(2 // 3) #Deja solo la parte entera del resultado
+print("Hola " + " python") #El más en string sirve para concatenar
+#con "+" lo da junto, con "," lo separa, con "*" da error y con "-" da error 
+
+#print("Hola " + 5) no se puede, para hacerlo hay que hacer lo siguiente, 2 maneras:
+print("Hola " + str(5))
+#cinco = str(5)
+#print("Hola " + cinco)
+print("Hola " * 5)#Repite hola 5 veces
+print("hola " * int(2.5)) #Tocaria castear a entero para poder hacerlo
+
+#Operadores comparativos:
+#En numeros
+print(3 < 4) #true // más pequeño
+print(3 > 4) #false //más grande
+print(3 >= 4) #false //grande igual
+print(3 <= 4) #true //menor igual
+print(3 == 4) #false //igual
+print(3 != 4) #true //distinto
+
+#En strings se comparan según su valor unicode(ASCII), las mayusculas y minusculas no son iguales.
+print()
+print("Hola" < "Python") #true 
+print("Hola" > "Python") #false
+print("Hola" >= "Hola") #true
+print("aaaa" > "abaa") #false
+print(len("aaaa") > len("abaa")) #false
+print("Hola" <= "Python") #true
+print("Hola" == "Hola") #true
+print("Hola" != "Python") #true
+ 
+#Operadores logicos
+#and = ambas condiciones son verdaderas
+#or = 1 condición es verdadera
+#not = invierte el valor logico, true pasa a ser false y viceversa
+print()
+print(3 > 4 and "hola" > "python") #false
+print(3 > 4 or "hola" > "python") #false
+print(3 < 4 and "hola" < "python") #true
+print(3 < 4 or "hola" > "python") #true
+#Primero se evalua parentesis y lo que haya dentro, luego el not ya que niega el valor lógico, luego and y finalmente or en orden fijo de precedencia
+print(3 < 4 or ("Hola" > "Python" and 4 == 4)) #true
+print(not(3 > 4))
